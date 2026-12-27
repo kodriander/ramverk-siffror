@@ -1,6 +1,15 @@
 {
   "konto": "ramverkstudios",
   "nu": {
+    "hamtad": "2026-12-27T06:08:22.447Z",
+    "visningar": 2279676,
+    "gillningar": 196760,
+    "delningar": 38555,
+    "foljare": 3796,
+    "medianvisningar": 94676,
+    "filmer": 24
+  },
+  "fore": {
     "hamtad": "2026-12-27T05:53:04.885Z",
     "visningar": 2278358,
     "gillningar": 196645,
@@ -8,14 +17,5 @@
     "foljare": 3792,
     "medianvisningar": 96031,
     "filmer": 23
-  },
-  "fore": {
-    "hamtad": "2026-12-27T05:37:47.400Z",
-    "visningar": 2286856,
-    "gillningar": 196756,
-    "delningar": 38507,
-    "foljare": 3788,
-    "medianvisningar": 94612,
-    "filmer": 24
   }
 }
